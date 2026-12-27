@@ -1,5 +1,5 @@
 # MiSTercade gamecontroller database (grouped by identical mappings)
-# 6012 games in 534 unique mapping groups
+# 6013 games in 534 unique mapping groups
 # Versions: V2
 #
 # Button mapping: MiSTercade -> Xbox
