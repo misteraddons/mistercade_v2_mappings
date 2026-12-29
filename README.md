@@ -1,17 +1,9 @@
-# MiSTercade Mapping Updater
-This database can be integrated in MiSTer FPGA by editing the `downloader.ini` file at the root of the SD. 
+# Old address for MiSTercade maps
 
-This mapping has Down + Start hardcoded for the OSD menu combo. If you prefer not to use Down + Start, you'll want to avoid using the preset mapping repositories. You can always copy and paste mappings, or create the mappings by hand.
+The maps are now in [MiSTercade](https://github.com/misteraddons/MiSTercade).
 
-For tournaments, please manage your mappings manually (either copy and paste the indiviaul mapping files, or manually map games). This will avoid players accidentally pressing Down + Start during gameplay. Thanks!
+If your MiSTer is set up with `misteraddons/mistercade_v2_mappings`, it keeps getting every new map. You don't need to change anything.
 
-## How to Integrate the Mappings into MiSTer Downloader:
-To integrate it in a MiSTer device, add the following section to the end of to the file `downloader.ini` that should be placed at the root of the SD (if it doesn't exist, you may create it for this purpose):
-```ini
-[misteraddons/mistercade_v2_mappings]
-db_url = https://raw.githubusercontent.com/misteraddons/mistercade_v2_mappings/db/db.json.zip
-```
-After that, run *downloader* or *update_all* as usual. It will try to fetch the files from your newly created database. 
+For a new setup, use the [mapping installer](https://github.com/misteraddons/MiSTercade#recommended-installer).
 
-## Free-play Mapping Repository
-If you want to try the `freeplay` mapping repository (start assigned to start and coin), go here: https://github.com/misteraddons/mistercade_v2_freeplay_mappings
+This repository only holds a copy of the finished database, in the branch `db`, and the controller file that belongs to it. Both the copy and MiSTercade are updated automatically.
